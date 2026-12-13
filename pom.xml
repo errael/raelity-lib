@@ -76,7 +76,7 @@
     <argLine></argLine>
     <mockito.version>5.24.0</mockito.version>
     <maven-dependency-plugin.version>3.11.0</maven-dependency-plugin.version>
-    <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
+    <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
 
     <!-- Publish Plugins -->
     <maven-deploy-plugin.version>3.2.0</maven-deploy-plugin.version>
